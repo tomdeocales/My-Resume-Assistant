@@ -1,0 +1,27 @@
+{
+  "name": "tom-deocales-resume-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-powered resume assistant for Tom De Luna Deocales with email functionality",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "mcp": "node src/mcp/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "next": "15.4.5",
+    "nodemailer": "^6.9.7",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "15.4.5"
+  }
+}

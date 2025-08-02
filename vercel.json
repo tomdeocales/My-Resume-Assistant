@@ -1,0 +1,9 @@
+{
+  "name": "tom-deocales-resume-assistant",
+  "version": 2,
+  "functions": {
+    "src/pages/api/*.js": {
+      "maxDuration": 30
+    }
+  }
+} 
