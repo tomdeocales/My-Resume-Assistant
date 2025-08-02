@@ -8,7 +8,7 @@
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd tom-deocales-resume-assistant
+   cd My-Resume-Assistant
    ```
 
 2. **Install dependencies**
